@@ -1,5 +1,10 @@
 # Live AI Resume Improver
 
+<img width="1436" height="687" alt="image" src="https://github.com/user-attachments/assets/c5195713-d09d-4abf-a0dc-ef079a696b5a" />
+
+<img width="1436" height="687" alt="image" src="https://github.com/user-attachments/assets/1e673948-2374-4eb8-83c1-a253e810b71f" />
+
+
 A full-stack resume analyzer built with React, Tailwind CSS, Axios, Python FastAPI, and OpenAI.
 
 ## Structure
